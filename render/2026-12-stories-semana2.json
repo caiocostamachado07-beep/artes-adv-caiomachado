@@ -1,0 +1,19 @@
+{
+ "arquivo": "2026-12-stories-0811",
+ "stories": [
+  {
+   "estilo": "post_feed",
+   "kicker": "DIREITO DO CONSUMIDOR",
+   "post": "arte/2026-12-07-timeline-presente-defeito-01.png",
+   "titulo": "Presente com defeito? Veja os prazos"
+  },
+  {
+   "estilo": "dica",
+   "kicker": "DIREITO DIGITAL E LGPD",
+   "foto": "banco/fraudebancaria/0vGohk5aw6E.jpg",
+   "crop_y": 0.4,
+   "titulo": "A loja pediu dados demais?",
+   "texto": "Ao comprar, só devem ser pedidos os **dados necessários** para a finalidade informada (LGPD, art. 6º, III). Desconfie do que não combina com a compra."
+  }
+ ]
+}

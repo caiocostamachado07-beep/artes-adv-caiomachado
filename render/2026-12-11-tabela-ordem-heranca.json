@@ -1,0 +1,35 @@
+{
+ "arquivo": "2026-12-11-tabela-ordem-heranca",
+ "kicker": "DIREITO SUCESSÓRIO",
+ "telas": [
+  {
+   "estilo": "tabela",
+   "titulo": "Quem herda primeiro? A ordem da herança",
+   "sub": "Quem existe em uma classe afasta as seguintes.",
+   "colunas": [
+    "Ordem",
+    "Quem herda"
+   ],
+   "linhas": [
+    [
+     "1ª",
+     "Filhos e netos (descendentes)"
+    ],
+    [
+     "2ª",
+     "Pais e avós (ascendentes)"
+    ],
+    [
+     "3ª",
+     "Cônjuge ou companheiro(a)"
+    ],
+    [
+     "4ª",
+     "Irmãos, sobrinhos, tios, primos"
+    ]
+   ],
+   "nota": "O cônjuge ou companheiro(a) também pode herdar junto com os filhos (conforme o regime de bens) ou com pais e avós. Código Civil, art. 1.829; STF, RE 878.694.",
+   "c2": 300
+  }
+ ]
+}

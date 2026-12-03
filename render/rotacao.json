@@ -12,7 +12,7 @@
    "Direito de Vizinhança",
    "Compliance"
   ],
-  "proximo": 4
+  "proximo": 7
  },
  "posts_comuns": {
   "_regra": "desde 11/11/2026: SEMPRE foto pública do banco de imagens (o Caio pediu para não usar mais fotos dele)",
@@ -51,7 +51,11 @@
   "2026-11-17: estilos e modelos de Stories passam a ser sorteados (aleatórios, sem repetir os últimos).",
   "2026-11-30 post comum: fluxo (despesa médica no IR, Lei 9.250/95 art. 8º; sem foto) | area Tributário e IR",
   "2026-12-02 carrossel: moldura (LGPD na pequena empresa, arts. 6º, 7º, 46, 48; fotos banco/lgpd DcpblPZ6fDA, 9a1rahl70i4, xBxFqxkxGYk, E4Q1g5Uf_7A, qJRSDvBudxM) | area Digital e LGPD",
-  "2026-12-01 story: sabia (5 anos, CDC art. 27) | 2026-12-04 story: alerta (2ª parcela do 13º até 20/12)"
+  "2026-12-01 story: sabia (5 anos, CDC art. 27) | 2026-12-04 story: alerta (2ª parcela do 13º até 20/12)",
+  "2026-12-07 post comum: timeline (prazos do CDC para presente com defeito, arts. 26 e 49; sem foto) | area Consumidor",
+  "2026-12-09 carrossel: claro (salário-maternidade, Lei 8.213/91 arts. 71, 71-A, 25 III; fotos banco/salariomaternidade dukKK0KVroc, E2kIeFnVeGA, x0U9Huf71eM) | area Previdenciário",
+  "2026-12-11 post comum: tabela (ordem da herança, CC art. 1.829; sem foto) | area Sucessório",
+  "2026-12-08 story: post_feed (presente com defeito) | 2026-12-11 story: dica (LGPD, dados necessários, art. 6º III; foto banco/fraudebancaria 0vGohk5aw6E)"
  ],
  "estilos": {
   "_regra": "desde 17/11/2026 (pedido do Caio): estilos SORTIDOS, de forma aleatória. Para cada peça, sorteie um estilo da lista 'opcoes' do tipo da peça, sem repetir nenhum dos 3 últimos usados nesse tipo (veja 'ultimos'), e atualize 'ultimos'. O estilo 'atual' também entra no sorteio.",
@@ -70,9 +74,9 @@
     "fluxo"
    ],
    "ultimos": [
-    "checklist",
-    "numero",
-    "fluxo"
+    "fluxo",
+    "timeline",
+    "tabela"
    ]
   },
   "carrossel": {
@@ -86,9 +90,9 @@
     "perguntas"
    ],
    "ultimos": [
-    "passo_a_passo",
     "mito",
-    "moldura"
+    "moldura",
+    "claro"
    ]
   },
   "_extra": "mudou_lei NÃO entra no ciclo: use só quando houver novidade legal real e recente na área da vez (substitui o estilo da vez sem avançar o ciclo)."
@@ -104,9 +108,8 @@
    "termo"
   ],
   "ultimos": [
-   "termo",
-   "sabia",
-   "alerta"
+   "post_feed",
+   "dica"
   ]
  }
 }

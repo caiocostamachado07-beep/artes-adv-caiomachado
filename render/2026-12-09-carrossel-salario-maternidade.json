@@ -1,0 +1,48 @@
+{
+ "arquivo": "2026-12-09-carrossel-salario-maternidade",
+ "kicker": "DIREITO PREVIDENCIÁRIO",
+ "capa": {
+  "foto": "banco/salariomaternidade/dukKK0KVroc.jpg",
+  "crop_x": 0.5,
+  "crop_y": 0.4,
+  "chamada": "Salário-maternidade",
+  "titulo": "Vai ter um bebê?|Conheça o benefício",
+  "texto": "O INSS paga **120 dias** à segurada que tem um filho, adota ou recebe guarda para adoção (Lei 8.213/91, arts. 71 e 71-A).",
+  "cta": "Passe para o lado e entenda"
+ },
+ "paginas": [
+  {
+   "titulo": "Quem pode receber?",
+   "paragrafos": [
+    "• Empregada, doméstica e trabalhadora avulsa",
+    "• Contribuinte individual, MEI e facultativa",
+    "• Segurada especial (rural)",
+    "• Desempregada que **ainda mantém a qualidade de segurada**"
+   ]
+  },
+  {
+   "foto": "banco/salariomaternidade/E2kIeFnVeGA.jpg",
+   "crop_y": 0.45,
+   "titulo": "E a carência?",
+   "paragrafos": [
+    "**Sem carência** para empregada, doméstica e avulsa. Para MEI, autônoma e facultativa, são **10 contribuições mensais**."
+   ]
+  },
+  {
+   "titulo": "Como pedir?",
+   "paragrafos": [
+    "Pelo **Meu INSS** (site ou aplicativo) ou pela central **135**.",
+    "Tenha em mãos documentos pessoais e a certidão de nascimento ou o termo de guarda ou adoção.",
+    "Empregada com carteira assinada: em regra, quem paga é a **empresa**."
+   ]
+  }
+ ],
+ "final": {
+  "foto": "banco/salariomaternidade/x0U9Huf71eM.jpg",
+  "crop_x": 0.5,
+  "crop_y": 0.2,
+  "l1": "Ficou com dúvida?",
+  "l2": "Fale comigo!",
+  "texto": "Me chama no direct que eu te oriento no seu caso."
+ }
+}

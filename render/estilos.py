@@ -231,7 +231,7 @@ def tabela(t, k):
     im, d = base(False); header(d, False, k)
     y = lines(d, M, 160, t["titulo"], serif(54), W - 2 * M, NAVY, 68) + 10
     if t.get("sub"): y = lines(d, M, y, t["sub"], sans("Regular", 30), W - 2 * M, TXT, 42) + 20
-    c1 = M + 40; c2 = W // 2 + 60; rh = 74
+    c1 = M + 40; c2 = t.get("c2", W // 2 + 60); rh = 74
     d.rounded_rectangle((M, y, W - M, y + rh), radius=18, fill=NAVY)
     hf = sans("Bold", 28); d.text((c1, y + 22), t["colunas"][0].upper(), font=hf, fill=BEIGE); d.text((c2, y + 22), t["colunas"][1].upper(), font=hf, fill=BEIGE)
     y += rh + 6

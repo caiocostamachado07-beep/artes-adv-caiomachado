@@ -77,6 +77,12 @@ def capa(sp,total):
 def pagina(p,num,total,k):
     im,d=base(); kick(d,k); contador(d,num,total)
     y=200
+    if p.get("foto"):
+        ph=Image.open(f"{R}/{p['foto']}").convert("RGB"); bw,bh=W-2*M,400
+        sc=max(bw/ph.width,bh/ph.height); ph=ph.resize((int(ph.width*sc)+1,int(ph.height*sc)+1),Image.LANCZOS)
+        cy=p.get("crop_y",0.5); top=int((ph.height-bh)*cy); ph=ph.crop(((ph.width-bw)//2,top,(ph.width-bw)//2+bw,top+bh))
+        mk=Image.new("L",(bw,bh),0); ImageDraw.Draw(mk).rounded_rectangle((0,0,bw,bh),radius=36,fill=255)
+        im.paste(ph,(M,130),mk); d=ImageDraw.Draw(im); y=560
     for l in wrap(d,p["titulo"],serif(66),W-2*M): d.text((M,y),l,font=serif(66),fill=NAVY); y+=82
     y+=40; rule(d,M,y); y+=70
     if p.get("sub"): d.text((M,y),p["sub"],font=serif(46),fill=NAVY); y+=86

@@ -1,0 +1,28 @@
+{
+ "arquivo": "2026-12-07-timeline-presente-defeito",
+ "kicker": "DIREITO DO CONSUMIDOR",
+ "telas": [
+  {
+   "estilo": "timeline",
+   "titulo": "Presente com defeito? Veja os prazos do CDC",
+   "marcos": [
+    [
+     "Dia 0",
+     "Você recebe o produto. Guarde a **nota fiscal** e a embalagem."
+    ],
+    [
+     "Até 7 dias",
+     "Compra feita **fora da loja** (internet, telefone): dá para **desistir sem justificar** (art. 49)."
+    ],
+    [
+     "Até 30 dias",
+     "Prazo para reclamar de defeito em produto **não durável**, como alimento ou perfume (art. 26, I)."
+    ],
+    [
+     "Até 90 dias",
+     "Prazo para reclamar de defeito em produto **durável**, como celular ou eletrodoméstico (art. 26, II)."
+    ]
+   ]
+  }
+ ]
+}
