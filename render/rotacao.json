@@ -12,7 +12,7 @@
    "Direito de Vizinhança",
    "Compliance"
   ],
-  "proximo": 7
+  "proximo": 0
  },
  "posts_comuns": {
   "_regra": "desde 11/11/2026: SEMPRE foto pública do banco de imagens (o Caio pediu para não usar mais fotos dele)",
@@ -55,7 +55,10 @@
   "2026-12-07 post comum: timeline (prazos do CDC para presente com defeito, arts. 26 e 49; sem foto) | area Consumidor",
   "2026-12-09 carrossel: claro (salário-maternidade, Lei 8.213/91 arts. 71, 71-A, 25 III; fotos banco/salariomaternidade dukKK0KVroc, E2kIeFnVeGA, x0U9Huf71eM) | area Previdenciário",
   "2026-12-11 post comum: tabela (ordem da herança, CC art. 1.829; sem foto) | area Sucessório",
-  "2026-12-08 story: post_feed (presente com defeito) | 2026-12-11 story: dica (LGPD, dados necessários, art. 6º III; foto banco/fraudebancaria 0vGohk5aw6E)"
+  "2026-12-08 story: post_feed (presente com defeito) | 2026-12-11 story: dica (LGPD, dados necessários, art. 6º III; foto banco/fraudebancaria 0vGohk5aw6E)",
+  "2026-12-14 post comum: atual (galhos e raízes do vizinho, CC art. 1.283; banco/vizinhanca xYiKJsbgXNo) | area Vizinhança",
+  "2026-12-16 carrossel: lei_checklist (brindes a agentes públicos, Lei 12.846/2013 arts. 2º, 5º I, 6º I; fotos banco/compliancebrindes Ds5-yNVD9dE, rR59irzeUl0, sn4CTObr73o) | area Compliance",
+  "2026-12-15 story: termo (prescrição) | 2026-12-18 story: sabia (férias pagas 2 dias antes, CLT art. 145). Semana sem post na sexta."
  ],
  "estilos": {
   "_regra": "desde 17/11/2026 (pedido do Caio): estilos SORTIDOS, de forma aleatória. Para cada peça, sorteie um estilo da lista 'opcoes' do tipo da peça, sem repetir nenhum dos 3 últimos usados nesse tipo (veja 'ultimos'), e atualize 'ultimos'. O estilo 'atual' também entra no sorteio.",
@@ -74,9 +77,9 @@
     "fluxo"
    ],
    "ultimos": [
-    "fluxo",
     "timeline",
-    "tabela"
+    "tabela",
+    "atual"
    ]
   },
   "carrossel": {
@@ -90,9 +93,9 @@
     "perguntas"
    ],
    "ultimos": [
-    "mito",
     "moldura",
-    "claro"
+    "claro",
+    "lei_checklist"
    ]
   },
   "_extra": "mudou_lei NÃO entra no ciclo: use só quando houver novidade legal real e recente na área da vez (substitui o estilo da vez sem avançar o ciclo)."
@@ -108,8 +111,8 @@
    "termo"
   ],
   "ultimos": [
-   "post_feed",
-   "dica"
+   "termo",
+   "sabia"
   ]
  }
 }
