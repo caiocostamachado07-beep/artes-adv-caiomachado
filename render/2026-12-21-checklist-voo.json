@@ -1,0 +1,18 @@
+{
+ "arquivo": "2026-12-21-checklist-voo",
+ "kicker": "DIREITO DO CONSUMIDOR",
+ "telas": [
+  {
+   "estilo": "checklist",
+   "titulo": "Voo atrasado ou cancelado? Confira:",
+   "itens": [
+    "Guarde bilhete, embarque e prints dos avisos",
+    "Mais de 2 horas: peça alimentação (voucher ou crédito)",
+    "Mais de 4 horas: peça hospedagem (se pernoitar) e transporte",
+    "Cancelamento ou atraso longo: reacomodação, reembolso ou outro transporte",
+    "Guarde as notas dos gastos com comida e transporte"
+   ],
+   "nota": "Regras da ANAC (Res. 400/2016, atualizada em 2026). Reclame na companhia ou no consumidor.gov.br."
+  }
+ ]
+}

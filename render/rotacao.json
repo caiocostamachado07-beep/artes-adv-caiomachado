@@ -12,7 +12,7 @@
    "Direito de Vizinhança",
    "Compliance"
   ],
-  "proximo": 0
+  "proximo": 3
  },
  "posts_comuns": {
   "_regra": "desde 11/11/2026: SEMPRE foto pública do banco de imagens (o Caio pediu para não usar mais fotos dele)",
@@ -58,7 +58,11 @@
   "2026-12-08 story: post_feed (presente com defeito) | 2026-12-11 story: dica (LGPD, dados necessários, art. 6º III; foto banco/fraudebancaria 0vGohk5aw6E)",
   "2026-12-14 post comum: atual (galhos e raízes do vizinho, CC art. 1.283; banco/vizinhanca xYiKJsbgXNo) | area Vizinhança",
   "2026-12-16 carrossel: lei_checklist (brindes a agentes públicos, Lei 12.846/2013 arts. 2º, 5º I, 6º I; fotos banco/compliancebrindes Ds5-yNVD9dE, rR59irzeUl0, sn4CTObr73o) | area Compliance",
-  "2026-12-15 story: termo (prescrição) | 2026-12-18 story: sabia (férias pagas 2 dias antes, CLT art. 145). Semana sem post na sexta."
+  "2026-12-15 story: termo (prescrição) | 2026-12-18 story: sabia (férias pagas 2 dias antes, CLT art. 145). Semana sem post na sexta.",
+  "2026-12-21 post comum: checklist (voo atrasado/cancelado, ANAC Res. 400/2016 atualizada pela 813/2026; sem foto) | area Consumidor",
+  "2026-12-23 carrossel: perguntas (período de graça, Lei 8.213/91 art. 15; fotos banco/qualidadesegurado ebvCsRypmxM, 4Sq4L3DTQow, mexeVPlTB6k) | area Previdenciário",
+  "2026-12-25 post comum: certo_errado (guarda de comprovantes do IR, 5 anos; sem foto) | area Tributário e IR",
+  "2026-12-22 story: mito (garantia em promoção, CDC 24 e 26) | 2026-12-25 story: post_feed (carrossel período de graça). Semana COM post na sexta."
  ],
  "estilos": {
   "_regra": "desde 17/11/2026 (pedido do Caio): estilos SORTIDOS, de forma aleatória. Para cada peça, sorteie um estilo da lista 'opcoes' do tipo da peça, sem repetir nenhum dos 3 últimos usados nesse tipo (veja 'ultimos'), e atualize 'ultimos'. O estilo 'atual' também entra no sorteio.",
@@ -77,9 +81,9 @@
     "fluxo"
    ],
    "ultimos": [
-    "timeline",
-    "tabela",
-    "atual"
+    "atual",
+    "checklist",
+    "certo_errado"
    ]
   },
   "carrossel": {
@@ -93,9 +97,9 @@
     "perguntas"
    ],
    "ultimos": [
-    "moldura",
     "claro",
-    "lei_checklist"
+    "lei_checklist",
+    "perguntas"
    ]
   },
   "_extra": "mudou_lei NÃO entra no ciclo: use só quando houver novidade legal real e recente na área da vez (substitui o estilo da vez sem avançar o ciclo)."
@@ -111,8 +115,8 @@
    "termo"
   ],
   "ultimos": [
-   "termo",
-   "sabia"
+   "mito",
+   "post_feed"
   ]
  }
 }
